@@ -49,4 +49,3 @@ Running Tests: mvn test
 
 Authors:
 Tomer Todria - Computer Science student at Ben-Gurion University
-Asaf Katz - Computer Science student at Ben-Gurion University
